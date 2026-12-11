@@ -1,4 +1,4 @@
-## Hi, I'm Evgenij Reznik
+## Hi, I'm Evgen Reznik
 
 I'm a software developer based in Hannover, Germany, with a primary focus on Java and backend development.
 
